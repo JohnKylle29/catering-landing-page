@@ -1,0 +1,9 @@
+/.vs/
+/KuyaFherCatering.Web/bin/
+/KuyaFherCatering.Web/obj/
+*.csproj.user
+*.suo
+
+# Local backups and planning notes
+/Backups/
+/PLAN.md
